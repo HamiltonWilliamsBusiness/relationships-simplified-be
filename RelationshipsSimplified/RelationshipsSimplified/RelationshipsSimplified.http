@@ -1,0 +1,6 @@
+@RelationshipsSimplified_HostAddress = http://localhost:5032
+
+GET {{RelationshipsSimplified_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

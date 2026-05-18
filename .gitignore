@@ -7,6 +7,13 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/Dotnet.gitignore
 
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
@@ -17,16 +24,22 @@ x86/
 [Ww][Ii][Nn]32/
 [Aa][Rr][Mm]/
 [Aa][Rr][Mm]64/
+
 bld/
 [Bb]in/
 [Oo]bj/
+
+## Logs
 [Ll]og/
 [Ll]ogs/
+*.log
 
 # .NET Core
+artifacts/
+*.nupkg
+*.snupkg
 project.lock.json
 project.fragment.lock.json
-artifacts/
 
 # ASP.NET Scaffolding
 ScaffoldingReadMe.txt
@@ -36,8 +49,10 @@ ScaffoldingReadMe.txt
 # NuGet Symbol Packages
 *.snupkg
 
-# dotenv environment variables file
+# Environment / secrets
 .env
+appsettings.Development.json
+secrets.json
 
 # Others
 ~$*
@@ -45,6 +60,13 @@ ScaffoldingReadMe.txt
 CodeCoverage/
 
 # MSBuild Binary and Structured Log
+*.binlog
+
+# Test results
+TestResults/
+*.trx
+
+# MSBuild
 *.binlog
 
 # MSTest test Results
